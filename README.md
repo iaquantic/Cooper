@@ -27,6 +27,8 @@ modelo/
   animacion/        Versión FBX con esqueleto para animar
   renders/          Imágenes con fondo transparente: modos/, expresiones/ y comparacion/ (.png)
   NOTAS.md          Notas de la versión entregada (v019): nombres de accesorios y visibilidad por modo
+videos/
+  presentacion/     Vídeo de presentación para redes (voz de niño, Higgsfield): guion, voz, vídeo y scripts (GUION.md)
 SOLICITUD-MODELADOR-3D.md   Pedido al Modelador 3D
 ```
 
@@ -37,7 +39,7 @@ SOLICITUD-MODELADOR-3D.md   Pedido al Modelador 3D
 
 ## Archivos grandes (Git LFS)
 
-Desde la v013, los `.glb`, `.fbx`, `.blend` y `.png` se guardan con Git LFS (ver `.gitattributes`). El
+Desde la v013, los `.glb`, `.fbx`, `.blend` y `.png` (y desde el vídeo de presentación, los `.mp4` y `.mp3`) se guardan con Git LFS (ver `.gitattributes`). El
 repositorio solo guarda una referencia y el archivo real se descarga aparte. Así, cada versión nueva no
 engorda el historial.
 
