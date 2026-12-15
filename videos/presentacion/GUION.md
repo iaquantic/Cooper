@@ -3,6 +3,10 @@
 Vídeo vertical (1080 × 1920, 26 s) para redes sociales en el que Cooper se presenta: quién es, a quién
 pertenece y para qué existe. Hecho el 2026-12-15 con Higgsfield. **Archivo final: `cooper_presentacion.mp4`.**
 
+En Miro está en la Zona 9 · Cooper del tablero «Quantic Desarrollo»
+(https://miro.com/app/board/uXjVGvwBkuA=/?moveToWidget=3458764693529497946), junto con la ficha, los
+modos, las expresiones y los archivos de Cooper.
+
 ## Guion (voz de niño)
 
 > ¡Hola, hola! Soy Cooper, el pulpo de Quantic. Sí, tengo ocho tentáculos... ¡y los uso todos!
