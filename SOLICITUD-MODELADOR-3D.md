@@ -24,7 +24,7 @@ Regenera todos los renders en los que se ve el pecho y las exportaciones (`.blen
 cambies nada más: colores, logos del portátil y de la taza, geometría, brazos, animaciones, nombres `Acc_*`
 y visibilidad por modo siguen como en v014.
 
-Antes de subir, haz `git pull` de la rama claude/admiring-planck-jnf3aj (anoté estos puntos en
+Antes de subir, haz `git pull` de la rama main (anoté estos puntos en
 `modelo/NOTAS.md`). Súbelo a esa rama, sustituyendo los archivos v014 por los v015, con su `modelo/NOTAS.md`.
 Antes del commit, comprueba con `git lfs status` que los archivos binarios nuevos van por LFS. La
 personalidad de la ficha no se toca.
